@@ -1,4 +1,5 @@
 def check_temperature(temp_str):
+    """ check if the temperature is between 0 and 40 """
     print(f"Testing temperature: {temp_str}")
 
     try:
@@ -16,6 +17,7 @@ def check_temperature(temp_str):
 
 
 def test_temperature_input():
+    """ testing with different temperature values"""
     print("=== Garden Temperature Checker ===\n")
     check_temperature("25")
     check_temperature("abc")

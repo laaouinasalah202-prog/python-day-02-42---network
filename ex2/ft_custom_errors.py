@@ -1,4 +1,5 @@
 class GardenError(Exception):
+    """ catch all Errors """
     pass
 
 
@@ -11,15 +12,18 @@ class WaterError(GardenError):
 
 
 def plant(name):
+    """ raise plant errors """
     if (name == "Tomato"):
         raise PlantError("The tomato plant is wilting!")
 
 
 def water():
+    """ raise water errors """
     raise WaterError("Not enough water in the tank!")
 
 
 def ErrorStatus():
+    """Raise your custom errors in different situations"""
     print("=== Custom Garden Errors Demo ===\n")
 
     print("Testing PlantError...")

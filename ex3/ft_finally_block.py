@@ -1,4 +1,6 @@
 def water_plants(plant_list):
+    """ Goes through each plant in the list
+     Handles errors if a plant name is invalid"""
     print("Opening watering system")
 
     try:
@@ -13,6 +15,7 @@ def water_plants(plant_list):
 
 
 def test_watering_system():
+    """testing with different values """
     plant = ["tomato", "lettuce", "carrots"]
     plant1 = ["tomato", None, "carrots"]
 

@@ -1,4 +1,6 @@
 def check_plant_health(plant_name, water_level, sunlight_hours):
+    """ check plant and water_level and sunlight_hours
+    is valid amd raise  appropriate errors """
     if plant_name == "":
         raise ValueError("Error: Plant name cannot be empty!")
 
@@ -18,6 +20,7 @@ def check_plant_health(plant_name, water_level, sunlight_hours):
 
 
 def test_plant_checks():
+    """testing with different values"""
     print("=== Garden Plant Health Checker ===\n")
     print("Testing good values...")
 

@@ -1,4 +1,5 @@
 def garden_operations():
+    """ demonstrates common errors """
     print("Testing ValueError...")
     try:
         int("sos")
@@ -32,6 +33,7 @@ def garden_operations():
 
 
 def test_error_types():
+    """Shows each type of error happening"""
     print("=== Garden Error Types Demo ===\n")
     garden_operations()
     print("All error types tested successfully!")
