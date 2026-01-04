@@ -26,7 +26,7 @@ class GardenManager:
                     raise PlantError("Plant name cannot be empty!")
                 else:
                     self.plants.append(n)
-                    print(f"Added {n["name"]} successfully")
+                    print(f"Added {n['name']} successfully")
         except PlantError as e:
             print(f"Error adding plant: {e}\n")
 
@@ -38,7 +38,7 @@ class GardenManager:
                 if p["water"] <= 0:
                     raise waterError("Not enough water in tank")
                 else:
-                    print(f"Watering {p["name"]} - success")
+                    print(f"Watering {p['name']} - success")
         except waterError as e:
             print(f"Error watering plant : {e}")
         finally:
@@ -51,22 +51,22 @@ class GardenManager:
         try:
             for a in plant:
                 if a["water"] > 10:
-                    raise healthError(f"Water level {a["water"]}"
+                    raise healthError(f"Water level {a['water']}"
                                       f" is too high (max 10)")
                 elif a["water"] < 1:
-                    raise healthError(f"Water level {a["water"]}"
+                    raise healthError(f"Water level {a['water']}"
                                       f" is too low (min 10)")
                 elif a["sun"] > 12:
-                    raise healthError(f"Sunlight hours {a["sun"]}"
+                    raise healthError(f"Sunlight hours {a['sun']}"
                                       f" is too high (max 12)")
                 elif a["sun"] < 2:
-                    raise healthError(f"Sunlight hours {a["sun"]}"
+                    raise healthError(f"Sunlight hours {a['sun']}"
                                       f" is too low (min 2)")
                 else:
-                    print(f"{a["name"]}: healthy (water: {a["water"]},"
-                          f" sun: {a["sun"]})")
+                    print(f"{a['name']}: healthy (water: {a['water']},"
+                          f" sun: {a['sun']})")
         except healthError as e:
-            print(f"Error checking {a["name"]}: {e}")
+            print(f"Error checking {a['name']}: {e}")
 
     def garden_recovery(self, plant):
         """ shows how the parent class can catch errors """
@@ -75,7 +75,7 @@ class GardenManager:
                 if p["water"] <= 0:
                     raise waterError("Not enough water in tank")
                 else:
-                    print(f"Watering {p["name"]} - success")
+                    print(f"Watering {p['name']} - success")
         except waterError as e:
             print(f"Caught GardenError: {e}")
             print("System recovered and continuing...\n")
